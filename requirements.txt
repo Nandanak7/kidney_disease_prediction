@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+streamlit
+pandas
+scikit-learn
+joblib
+lightgbm
+plotly
